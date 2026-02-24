@@ -1,0 +1,64 @@
+Explain  in detail about different Test Metrics with examples.
+Test Metrics are quantitative measures used to assess the quality, progress, productivity, and effectiveness of software testing activities. 
+They help project managers and QA teams make informed decisions and improve product quality.
+
+Percentage of Test Cases Executed:
+Formula:
+Percentage of Test Cases Executed = No. of Test Cases Executed Total/ No. of Test Cases Written × 100
+Example:
+Total Test Cases Written = 500
+Test Cases Executed = 425
+                    = 425 / 500 × 100
+                    = 85%
+Result: 85% of test cases have been executed.
+
+Test Case Effectiveness:
+Formula:
+Test Case Effectiveness = Number of Defects Detected / Number of Test Cases Run × 100
+Example:
+Test Cases Run = 400
+Defects Detected = 60
+                 = 60 / 400 × 100
+                 = 15 %
+Result: Test Case Effectiveness is 15%. This means 15% of executed test cases detected defects.
+
+Passed Test Cases Percentage:
+Correct interpretation: Passed / Executed × 100
+Formula:
+Passed Test Cases Percentage = Number of Passed Test Cases / Total Number of Tests Executed × 100
+Example:
+Total Executed = 400
+Passed = 320
+       = 320/400 × 100
+       = 80 %
+Result: 80% of test cases passed.
+
+Failed Test Cases Percentage:
+Formula:
+Failed Test Cases Percentage = Total Failed Test Cases / Total Tests Executed × 100
+Example:
+Total Executed = 400
+Failed = 60
+       = 60 / 400 × 100
+       = 15%
+Result: 15% of test cases failed.
+
+Blocked Test Cases Percentage:
+Formula:
+Blocked Test Cases Percentage = Total Blocked Test Cases / Total Tests Executed × 100
+Example:
+Total Executed = 400
+Blocked = 20
+        = 20 / 400 × 100
+        =5%
+Result: 5% of test cases are blocked.
+
+Fixed Defects Percentage:
+Formula:
+Fixed Defects Percentage = Total Defects Fixed / Total Defects Reported × 100
+Example:
+Total Defects Reported = 100
+Defects Fixed = 85
+              = 85 / 100 × 100
+              =85%
+Result: 85% of reported defects have been fixed.
